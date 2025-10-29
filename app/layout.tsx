@@ -9,7 +9,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 const _notoSansJP = Noto_Sans_JP({ subsets: ["latin"], weight: ["400", "700"] })
 
 export const metadata: Metadata = {
-  title: "DojoQuiz — Treine sua mente, evolua sua faixa",
+  title: "Hajime — Treine sua mente, evolua sua faixa",
   description:
     "Plataforma interativa de estudos e testes para avaliações de faixas de judô (Kyū). Domine técnicas, fundamentos e história do judô de forma prática.",
   generator: "v0.app",
